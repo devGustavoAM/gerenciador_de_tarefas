@@ -1,0 +1,1 @@
+Projeto utilizando tkinter e POO que terá como objetivo ser um gerenciador de tarefas
